@@ -1,0 +1,11 @@
+body{
+background:#1e1e1e;
+color:white;
+text-align:center;
+font-family:Arial;
+}
+#word{
+font-size:40px;
+letter-spacing:10px;
+margin:30px;
+}
